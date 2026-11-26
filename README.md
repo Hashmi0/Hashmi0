@@ -2,7 +2,7 @@
 
 **Senior Software Engineer · Full Stack** — based in Berlin, Germany 🇩🇪
 
-I've spent 8+ years building full-stack products with **React, Next.js, Vue.js, TypeScript, Node.js and Go**. My work covers accessible micro-frontends, REST APIs, backend microservices, and cloud infrastructure on **AWS and GCP**.
+I've spent 9+ years building full-stack products with **React, Next.js, Vue.js, TypeScript, Node.js and Go**. My work covers accessible micro-frontends, REST APIs, backend microservices, and cloud infrastructure on **AWS and GCP**.
 
 - 🔭 Right now I'm a **Senior Solutions Architect**. I build a client ERP on Next.js, PostgreSQL and Cloud Run, plus shared AI tooling for the team.
 - 🧩 Before that I worked on health-tech, real-time messaging (15+ Node.js microservices, Vue + Single-SPA micro-frontends), and enterprise software (Go, Node.js and AWS Lambda services, React and Vue apps).
@@ -14,7 +14,7 @@ I've spent 8+ years building full-stack products with **React, Next.js, Vue.js, 
 | Project | What it is | Stack |
 |---|---|---|
 | [**Snake Garden**](https://github.com/Hashmi0/snake-game) · [play ▶](https://snake-game-navy-beta.vercel.app) | 3D take on classic Snake with swipe & touch controls | TypeScript, Three.js, Vite |
-| [**Bike Bundle Builder**](https://github.com/Hashmi0/bike24) | Bike configurator with compatible accessories, persisted cart and stock-checked checkout | Next.js, TypeScript |
+| [**Bike Bundle Builder**](https://github.com/Hashmi0/bike-bundle-builder) | Bike configurator with compatible accessories, persisted cart and stock-checked checkout | Next.js, TypeScript |
 | [**Networked Tic-Tac-Toe**](https://github.com/Hashmi0/tic-tac-toe) | Concurrent TCP game server + terminal client | Go |
 | [**Bubble Reef**](https://github.com/Hashmi0/game) | Endless bubble shooter built for touch screens | Phaser, TypeScript, Vite |
 
