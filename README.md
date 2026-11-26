@@ -4,8 +4,8 @@
 
 I've spent 8+ years building full-stack products with **React, Next.js, Vue.js, TypeScript, Node.js and Go**. My work covers accessible micro-frontends, REST APIs, backend microservices, and cloud infrastructure on **AWS and GCP**.
 
-- 🔭 Right now I'm a **Senior Solutions Architect at [Polyfactor](https://github.com/Polyfactor)**. I build a client ERP on Next.js, PostgreSQL and Cloud Run, plus shared AI tooling for the team.
-- 🧩 Before that I worked on health-tech at **Ginione**, real-time messaging at **LivePerson** (15+ Node.js microservices, Vue + Single-SPA micro-frontends), and **Constellation Software** (Go, Node.js and AWS Lambda services, React and Vue apps).
+- 🔭 Right now I'm a **Senior Solutions Architect**. I build a client ERP on Next.js, PostgreSQL and Cloud Run, plus shared AI tooling for the team.
+- 🧩 Before that I worked on health-tech, real-time messaging (15+ Node.js microservices, Vue + Single-SPA micro-frontends), and enterprise software (Go, Node.js and AWS Lambda services, React and Vue apps).
 - 🤖 In my spare time I play with AI agents (n8n, Ollama, OpenRouter) and build small browser games.
 - 💬 Connect with me on [LinkedIn](https://www.linkedin.com/in/taha-hashmi-081397b3).
 
